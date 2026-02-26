@@ -1,1 +1,2 @@
 [2026-02-23 22:53:46] INVALID: "Test Book:Wrong Author:123:5" - InvalidISBNException: ISBN must be 13 digits: 123
+[2026-02-26 21:00:33] Error in catalog.txt: ISBN must be 13 digits (Text: Tafsir Ibn Kathir:Ibn Kathir:123:5)
